@@ -1,0 +1,773 @@
+Loading db file '/opt/eda/synopsys/syn/O-2018.06-SP1/libraries/syn/dw_foundation.sldb'
+Information: Failed to find dw_foundation.sldb in the user defined search_path, load it from 'Synopsys Root'. (UISN-70)
+Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
+Information: Building the design 'ICache' instantiated from design 'riscv_core' with
+	the parameters "ADDR_WIDTH=32,DATA_WIDTH=32,CACHE_DEPTH=256,LINE_WORDS=4". (HDL-193)
+Warning: Cannot find the design 'ICache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'DCache' instantiated from design 'riscv_core' with
+	the parameters "DATA_W=32,ADDR_W=32". (HDL-193)
+Warning: Cannot find the design 'DCache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'S55NLLGSPH_X512Y16D32_BW'. (HDL-193)
+Warning: Cannot find the design 'S55NLLGSPH_X512Y16D32_BW' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'ICache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'DCache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_iram'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_dram'. (LINK-5)
+Warning: The -area_high_effort_script option is ignored. To enable further area optimization, use the optimize_netlist -area command. (OPT-1341)
+Information: Performing power optimization. (PWR-850)
+Analyzing: "/home/sut541/homework/DC_FLOW/RP90T2_018G3HD5VSBCD1P6M9Tlib_FB_v1d3/synopsys/RP90T2_018g3_max_1d8V.db"
+Library analysis succeeded.
+Information: Running optimization using a maximum of 8 cores. (OPT-1500)
+Warning: Ignoring compile_fix_multiple_port_nets = TRUE. (UIO-60)
+Information: Failed to find dw_foundation.sldb in the user defined search_path, load it from 'Synopsys Root'. (UISN-70)
+Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | O-2018.06-DWBB_201806.1 |     *     |
+| Licensed DW Building Blocks        | O-2018.06-DWBB_201806.1 |     *     |
+============================================================================
+
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 639 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+  Simplifying Design 'riscv_core'
+
+Information: Building the design 'ICache' instantiated from design 'riscv_core' with
+	the parameters "ADDR_WIDTH=32,DATA_WIDTH=32,CACHE_DEPTH=256,LINE_WORDS=4". (HDL-193)
+Warning: Cannot find the design 'ICache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'DCache' instantiated from design 'riscv_core' with
+	the parameters "DATA_W=32,ADDR_W=32". (HDL-193)
+Warning: Cannot find the design 'DCache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'S55NLLGSPH_X512Y16D32_BW'. (HDL-193)
+Warning: Cannot find the design 'S55NLLGSPH_X512Y16D32_BW' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'ICache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'DCache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_iram'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_dram'. (LINK-5)
+Loaded alib file './alib-52/RP90T2_018g3_max_1d8V.db.alib'
+  Building model 'DW01_NAND2'
+Information: Ungrouping hierarchy u_imm_gen before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_main_ctrl before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_bju before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_mux_csr_wdata before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_forward before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_hazard before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_mux_mem2reg before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_mux_dram_data before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_mux_dram_data1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_mux_alu_src2 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_mux_alu_src1 before Pass 1 (OPT-776)
+Information: Ungrouping 11 of 32 hierarchies before Pass 1 (OPT-775)
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'BTB'
+Information: Added key list 'DesignWare' to design 'BTB'. (DDB-72)
+Information: The register 'BTB_reg_63__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_63__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_62__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_62__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_61__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_61__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_60__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_60__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_59__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_59__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_58__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_58__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_57__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_57__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_56__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_56__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_55__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_55__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_54__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_54__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_53__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_53__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_52__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_52__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_51__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_51__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_50__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_50__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_49__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_49__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_48__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_48__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_47__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_47__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_46__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_46__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_45__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_45__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_44__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_44__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_43__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_43__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_42__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_42__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_41__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_41__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_40__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_40__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_39__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_39__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_38__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_38__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_37__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_37__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_36__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_36__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_35__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_35__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_34__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_34__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_33__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_33__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_32__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_32__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_31__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_31__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_30__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_30__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_29__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_29__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_28__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_28__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_27__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_27__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_26__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_26__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_25__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_25__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_24__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_24__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_23__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_23__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_22__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_22__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_21__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_21__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_20__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_20__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_19__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_19__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_18__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_18__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_17__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_17__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_16__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_16__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_15__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_15__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_14__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_14__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_13__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_13__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_12__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_12__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_11__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_11__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_10__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_10__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_9__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_9__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_8__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_8__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_7__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_7__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_6__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_6__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_5__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_5__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_4__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_4__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_3__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_3__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_2__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_2__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_1__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_1__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_0__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'BTB_reg_0__1_' is a constant and will be removed. (OPT-1206)
+Memory usage for J1 task 943 Mbytes -- main task 943 Mbytes.
+  Processing 'Regfile'
+Information: Added key list 'DesignWare' to design 'Regfile'. (DDB-72)
+Memory usage for J2 task 943 Mbytes -- main task 943 Mbytes.
+  Processing 'CSR'
+ Implement Synthetic for 'CSR'.
+Memory usage for J3 task 943 Mbytes -- main task 943 Mbytes.
+  Processing 'riscv_core'
+Information: Added key list 'DesignWare' to design 'riscv_core'. (DDB-72)
+Information: The register 'redirect_target_pending_reg_0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'redirect_target_pending_reg_1_' is a constant and will be removed. (OPT-1206)
+ Implement Synthetic for 'riscv_core'.
+Memory usage for J4 task 943 Mbytes -- main task 943 Mbytes.
+  Processing 'MDU'
+Information: Added key list 'DesignWare' to design 'MDU'. (DDB-72)
+ Implement Synthetic for 'MDU'.
+Memory usage for J5 task 943 Mbytes -- main task 943 Mbytes.
+  Processing 'BHT'
+  Processing 'ALU'
+ Implement Synthetic for 'ALU'.
+Information: Added key list 'DesignWare' to design 'ALU'. (DDB-72)
+  Processing 'IFID'
+Information: The register 'o_IFID_pc_reg_0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'o_IFID_pc_reg_1_' is a constant and will be removed. (OPT-1206)
+  Processing 'LDU'
+ Implement Synthetic for 'LDU'.
+Information: Added key list 'DesignWare' to design 'LDU'. (DDB-72)
+  Processing 'mux3_1'
+  Processing 'STU'
+Information: Added key list 'DesignWare' to design 'STU'. (DDB-72)
+ Implement Synthetic for 'STU'.
+Memory usage for J6 task 943 Mbytes -- main task 943 Mbytes.
+  Processing 'icache_sram_bridge'
+Information: Added key list 'DesignWare' to design 'icache_sram_bridge'. (DDB-72)
+ Implement Synthetic for 'icache_sram_bridge'.
+  Processing 'dcache_sram_bridge'
+Information: Added key list 'DesignWare' to design 'dcache_sram_bridge'. (DDB-72)
+Information: The register 'w_current_state_reg_3_' is a constant and will be removed. (OPT-1206)
+ Implement Synthetic for 'dcache_sram_bridge'.
+  Processing 'MEMWB'
+  Processing 'PC'
+  Processing 'ALU_ADD'
+ Implement Synthetic for 'ALU_ADD'.
+Memory usage for J7 task 943 Mbytes -- main task 943 Mbytes.
+  Processing 'wrap_dram'
+Information: Added key list 'DesignWare' to design 'wrap_dram'. (DDB-72)
+Information: The register 'mem_op_r_reg_2_' is a constant and will be removed. (OPT-1206)
+ Implement Synthetic for 'wrap_dram'.
+  Processing 'IDEX'
+  Processing 'EXMEM'
+  Processing 'wrap_iram'
+Memory usage for J8 task 943 Mbytes -- main task 943 Mbytes.
+Information: Building the design 'ICache' instantiated from design 'riscv_core' with
+	the parameters "ADDR_WIDTH=32,DATA_WIDTH=32,CACHE_DEPTH=256,LINE_WORDS=4". (HDL-193)
+Warning: Cannot find the design 'ICache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'DCache' instantiated from design 'riscv_core' with
+	the parameters "DATA_W=32,ADDR_W=32". (HDL-193)
+Warning: Cannot find the design 'DCache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'S55NLLGSPH_X512Y16D32_BW'. (HDL-193)
+Warning: Cannot find the design 'S55NLLGSPH_X512Y16D32_BW' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'ICache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'DCache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_iram'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_dram'. (LINK-5)
+Warning: Design 'riscv_core' has '4' unresolved references. For more detailed information, use the "link" command. (UID-341)
+
+  Updating timing information
+Information: The register 'u_regfile/data_buff_reg_0__0_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__1_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__2_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__3_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__4_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__5_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__6_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__7_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__8_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__9_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__10_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__11_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__12_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__13_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__14_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__15_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__16_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__17_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__18_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__19_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__20_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__21_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__22_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__23_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__24_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__25_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__26_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__27_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__28_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__29_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__30_' will be removed. (OPT-1207)
+Information: The register 'u_regfile/data_buff_reg_0__31_' will be removed. (OPT-1207)
+Information: Updating design information... (UID-85)
+Information: The library cell 'tielo' in the library 'RP90T2_018g3_max_1d8V' is not characterized for internal power. (PWR-536)
+Information: The library cell 'tiehi' in the library 'RP90T2_018g3_max_1d8V' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+Information: The register 'u_idex/o_IDEX_pc_reg_1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_idex/o_IDEX_pc_reg_0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_63__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_62__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_61__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_59__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_58__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_57__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_55__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_54__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_53__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_51__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_50__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_49__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_47__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_46__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_45__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_43__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_42__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_41__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_39__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_38__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_37__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_35__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_34__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_33__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_31__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_30__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_29__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_27__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_26__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_25__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_23__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_22__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_21__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_19__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_18__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_17__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_15__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_14__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_13__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_11__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_10__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_9__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_7__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_6__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_5__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_3__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_2__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_1__1_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_63__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_62__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_61__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_59__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_58__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_57__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_55__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_54__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_53__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_51__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_50__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_49__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_47__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_46__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_45__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_43__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_42__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_41__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_39__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_38__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_37__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_35__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_34__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_33__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_31__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_30__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_29__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_27__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_26__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_25__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_23__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_22__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_21__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_19__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_18__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_17__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_15__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_14__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_13__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_11__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_10__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_9__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_7__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_6__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_5__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_3__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_2__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'gen_branch_predictor_u_BHT/bht_counters_reg_1__0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_PC/o_PC_if_pc_reg_0_' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_PC/o_PC_if_pc_reg_1_' is a constant and will be removed. (OPT-1206)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+Information: Updating design information... (UID-85)
+Memory usage for J9 task 943 Mbytes -- main task 943 Mbytes.
+Memory usage for J10 task 943 Mbytes -- main task 943 Mbytes.
+Information: Ungrouping hierarchy gen_branch_predictor_u_BHT/C681 'BHT_MUX_OP_64_6_1' #insts = 20. (OPT-777)
+Information: Ungrouping hierarchy gen_branch_predictor_u_BHT/C680 'BHT_MUX_OP_64_6_2' #insts = 33. (OPT-777)
+Information: Ungrouping hierarchy gen_branch_predictor_u_BTB/U3 'BTB_MUX_OP_64_6_57' #insts = 2453. (OPT-777)
+Information: Ungrouping hierarchy u_memwb 'MEMWB' #insts = 143. (OPT-777)
+Information: Ungrouping hierarchy u_dcache_bridge 'dcache_sram_bridge' #insts = 342. (OPT-777)
+Information: Ungrouping hierarchy u_ldu_formatter 'LDU' #insts = 98. (OPT-777)
+Information: Ungrouping hierarchy u_ex_mem 'EXMEM' #insts = 100. (OPT-777)
+Information: Ungrouping hierarchy u_forwardB_mux 'mux3_1' #insts = 67. (OPT-777)
+Information: Ungrouping hierarchy u_forwardA_mux 'mux3_3' #insts = 67. (OPT-777)
+Information: Ungrouping hierarchy u_idex 'IDEX' #insts = 226. (OPT-777)
+Information: Ungrouping hierarchy u_ifid 'IFID' #insts = 128. (OPT-777)
+Information: Ungrouping hierarchy gen_branch_predictor_u_BHT 'BHT' #insts = 148. (OPT-777)
+Information: Ungrouping hierarchy u_PC 'PC' #insts = 131. (OPT-777)
+Information: Ungrouping hierarchy u_ALU_ADD4_IF 'ALU_ADD' #insts = 5. (OPT-777)
+Memory usage for J11 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J12 task 1612 Mbytes -- main task 1612 Mbytes.
+Information: Ungrouping hierarchy u_alu/MDU_u0 'MDU' #insts = 2428. (OPT-777)
+  Mapping Optimization (Phase 1)
+Memory usage for J13 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J14 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J15 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J16 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J17 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J18 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J19 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J20 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J21 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J22 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J23 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J24 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J25 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J26 task 1612 Mbytes -- main task 1612 Mbytes.
+  Mapping Optimization (Phase 2)
+Memory usage for J27 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J28 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J29 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J30 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J31 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J32 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J33 task 1612 Mbytes -- main task 1612 Mbytes.
+  Mapping Optimization (Phase 3)
+Memory usage for J34 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J35 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J36 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J37 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J38 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J39 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J40 task 1612 Mbytes -- main task 1612 Mbytes.
+  Mapping Optimization (Phase 4)
+Memory usage for J41 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J42 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J43 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J44 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J45 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J46 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J47 task 1612 Mbytes -- main task 1612 Mbytes.
+  Mapping Optimization (Phase 5)
+  Mapping Optimization (Phase 6)
+  Mapping Optimization (Phase 7)
+  Mapping Optimization (Phase 8)
+  Mapping Optimization (Phase 9)
+  Mapping Optimization (Phase 10)
+  Mapping Optimization (Phase 11)
+  Mapping Optimization (Phase 12)
+  Mapping Optimization (Phase 13)
+  Mapping Optimization (Phase 14)
+  Mapping Optimization (Phase 15)
+  Mapping Optimization (Phase 16)
+  Mapping Optimization (Phase 17)
+  Mapping Optimization (Phase 18)
+  Mapping Optimization (Phase 19)
+Memory usage for J48 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J49 task 1612 Mbytes -- main task 1612 Mbytes.
+Information: Added key list 'DesignWare' to design 'CSR'. (DDB-72)
+Information: The register 'u_alu/MDU_u0/op_q_reg_3_' is a constant and will be removed. (OPT-1206)
+
+  Beginning Constant Register Removal
+  -----------------------------------
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+  Global Optimization (Phase 31)
+  Global Optimization (Phase 32)
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:03:35 1038664.5    104.98  410980.7  148449.3                           623836.5625
+    0:03:47 1048619.8     74.58  361214.5  148553.1                           628749.6875
+    0:03:47 1048619.8     74.58  361214.5  148553.1                           628749.6875
+    0:03:48 1048678.9     74.58  361325.2  148552.6                           628772.6875
+Memory usage for J50 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J51 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J52 task 1612 Mbytes -- main task 1612 Mbytes.
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+Memory usage for J53 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J54 task 1612 Mbytes -- main task 1612 Mbytes.
+Memory usage for J55 task 1612 Mbytes -- main task 1612 Mbytes.
+    0:03:59 1046323.7     76.69  361303.3  148491.2                           627520.8750
+    0:04:01 1043703.3     76.69  361350.3  148481.9                           626249.1250
+    0:04:04 1040787.3     76.40  360500.8  148467.6                           624750.1250
+    0:04:10 1040681.3     75.84  351553.8  148429.4                           624786.9375
+    0:04:12 1040662.9     75.84  351439.7  148427.1                           624748.9375
+    0:04:14 1040522.2     75.84  350748.6  148282.6                           624411.6250
+    0:04:14 1040522.2     75.84  350748.6  148282.6                           624411.6250
+    0:04:25 1063189.8     76.29  351810.0  148671.7                           637033.1250
+    0:04:25 1063189.8     76.29  351810.0  148671.7                           637033.1250
+    0:04:25 1063197.9     75.40  351445.8  148670.6                           637023.6875
+    0:04:25 1063197.9     75.40  351445.8  148670.6                           637023.6875
+    0:04:36 1081307.9     75.36  353159.1  149115.6                           647048.8750
+    0:04:36 1081307.9     75.36  353159.1  149115.6                           647048.8750
+    0:04:51 1087792.5     70.33  347048.4  149071.5                           650351.8750
+    0:04:51 1087792.5     70.33  347048.4  149071.5                           650351.8750
+    0:04:53 1088514.4     69.59  346994.5  149134.3                           650778.6250
+    0:04:53 1088514.4     69.59  346994.5  149134.3                           650778.6250
+    0:05:00 1090510.8     69.17  345793.4  149114.2                           651758.2500
+    0:05:00 1090510.8     69.17  345793.4  149114.2                           651758.2500
+    0:05:04 1092878.3     69.15  341680.0  149119.5                           653121.9375
+    0:05:04 1092878.3     69.15  341680.0  149119.5                           653121.9375
+    0:05:12 1094299.6     68.95  341646.2  149111.2                           653897.5000
+    0:05:12 1094299.6     68.95  341646.2  149111.2                           653897.5000
+    0:05:13 1094597.3     68.95  341633.6  149121.2                           654064.3125
+
+
+  Beginning Design Rule Fixing  (min_capacitance)  (max_transition)  (max_fanout)  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:05:13 1094597.3     68.95  341633.6  149121.2                           654064.3125
+  Global Optimization (Phase 33)
+  Global Optimization (Phase 34)
+  Global Optimization (Phase 35)
+    0:05:29 1129124.7     70.60  340322.4   21081.0 u_alu/net225105           666731.0000
+    0:05:32 1129167.6     70.60  340322.9   21045.6 u_regfile/data_buff[59]   666694.7500
+    0:05:39 1129059.5     70.60  340320.0   21024.3 u_alu/net229485           666615.2500
+    0:05:42 1129049.3     70.60  340320.4   21020.7 u_alu/net229426           666609.4375
+    0:06:01 1129069.7     70.60  340320.4   21015.3 u_regfile/data_buff[369]  666590.5625
+    0:06:05 1129265.4     70.60  338288.5   20734.9 d_w_ready                 666724.3750
+    0:06:10 1130093.4     70.60  338285.4   20592.9 net209638                 667227.6250
+    0:06:13 1130650.0     70.56  338349.4   20329.5 net212559                 667450.5625
+    0:06:17 1130641.9     70.56  338348.8   20312.4 net209464                 667429.5000
+    0:06:46 1130725.5     70.56  338354.7   20235.7 net241290                 667449.6250
+    0:06:48 1134926.2     70.56  339240.2   19863.3 gen_branch_predictor_u_BTB/n1375 669008.6250
+    0:06:49 1145552.4     70.56  339047.4   19839.2 gen_branch_predictor_u_BTB/n2678 670433.5000
+    0:06:51 1155799.3     70.56  338860.8   19809.7 gen_branch_predictor_u_BTB/n1268 671699.5625
+    0:06:52 1165995.2     70.56  338708.5   19778.7 gen_branch_predictor_u_BTB/n2775 673029.8125
+    0:06:54 1175463.1     70.56  338588.5   19718.9 gen_branch_predictor_u_BTB/n923 674172.8750
+    0:06:56 1185230.8     70.56  338494.3   19489.9 gen_branch_predictor_u_BTB/n1997 675817.3750
+    0:06:57 1195606.2     70.56  338249.2   19478.5 gen_branch_predictor_u_BTB/n3603 676735.5625
+    0:06:59 1205039.5     70.56  338082.1   19455.4 gen_branch_predictor_u_BTB/n2080 677489.3750
+    0:07:00 1214898.9     70.56  337917.7   19430.8 gen_branch_predictor_u_BTB/n2096 678272.3125
+    0:07:02 1224656.4     70.56  337769.7   19386.8 gen_branch_predictor_u_BTB/n666 679171.8125
+    0:07:03 1234258.9     70.56  337652.9   19217.9 gen_branch_predictor_u_BTB/n2493 680298.9375
+    0:07:05 1238168.0     70.56  337625.8   19055.4 u_regfile/data_buff[636]  681602.6250
+    0:07:07 1243266.0     70.56  337627.1   18932.3 u_regfile/data_buff[886]  683778.5000
+    0:07:08 1248759.6     70.56  337595.7   18820.9 u_regfile/data_buff[520]  686078.7500
+    0:07:09 1253967.6     70.56  338832.8   18728.7 u_alu/MDU_u0/n878         688112.1250
+    0:07:11 1256467.7     70.56  339862.4   18683.5 u_alu/net226784           689266.4375
+    0:07:12 1257248.7     70.56  339852.0   18650.1 EXMEM_alu_result[3]       689632.3125
+    0:07:14 1260690.8     70.56  339594.4   18418.8 n1043                     691126.9375
+    0:07:15 1263072.6     70.56  339579.7   18349.3 icache_fetch_addr[17]     691652.0000
+    0:07:17 1265564.5     70.56  339295.6   18186.0 net235774                 692651.3750
+    0:07:19 1265458.4     70.56  339379.8   18124.7 gen_branch_predictor_u_BTB/net216446 692578.7500
+    0:07:21 1265429.9     70.56  339358.7   17681.9 gen_branch_predictor_u_BTB/net216820 692571.0625
+    0:07:23 1265807.1     70.56  339174.6   16769.9 gen_branch_predictor_u_BTB/net215585 692761.9375
+    0:07:25 1265405.4     70.55  339128.9   16521.6 gen_branch_predictor_u_BTB/net216706 692508.6875
+    0:07:26 1265040.4     70.31  339095.9   16368.6 gen_branch_predictor_u_BTB/net214494 692328.3125
+    0:07:28 1264724.3     70.31  339081.2   16242.6 gen_branch_predictor_u_BTB/net215075 692175.5625
+    0:07:30 1264249.2     70.31  339061.5   16172.6 gen_branch_predictor_u_BTB/net215618 691930.8750
+    0:07:31 1263994.3     70.26  339046.7   16056.6 gen_branch_predictor_u_BTB/net217432 691835.3750
+    0:07:33 1263511.0     70.26  339034.3   16002.6 gen_branch_predictor_u_BTB/net214840 691598.6875
+    0:07:34 1263199.0     70.26  339029.9   15955.6 gen_branch_predictor_u_BTB/net215105 691474.6875
+    0:07:36 1262705.5     70.26  339030.3   15903.6 gen_branch_predictor_u_BTB/net213871 691205.9375
+    0:07:37 1262473.1     70.26  339028.9   15860.6 gen_branch_predictor_u_BTB/net213696 691108.8125
+    0:07:39 1262185.5     70.26  339029.6   15822.6 gen_branch_predictor_u_BTB/net214149 690975.0625
+    0:07:41 1261942.9     70.26  339021.1   15785.7 gen_branch_predictor_u_BTB/net214840 690843.0625
+    0:07:43 1261418.8     70.26  338294.2   15522.2 net209643                 690433.3750
+    0:07:44 1261202.7     70.26  338264.4   15489.2 gen_branch_predictor_u_BTB/net216450 690292.6875
+    0:07:46 1261180.2     70.26  338273.7   15344.2 gen_branch_predictor_u_BTB/net214624 690274.3750
+    0:07:48 1261047.7     70.26  338293.8   15203.2 gen_branch_predictor_u_BTB/net214579 690166.7500
+    0:07:50 1260949.8     70.26  338317.2   15073.2 gen_branch_predictor_u_BTB/net216084 690087.6250
+    0:07:51 1260927.4     70.26  338323.3   14988.2 gen_branch_predictor_u_BTB/net351645 690091.8125
+    0:07:53 1260970.2     70.26  338351.5   14878.2 gen_branch_predictor_u_BTB/net213686 690092.5625
+    0:07:54 1260868.2     70.26  337012.4   14818.2 u_regfile/net351577       689993.6875
+    0:07:56 1260819.3     70.26  337003.4   14760.2 net274917                 689942.5000
+    0:08:01 1262709.6     70.30  336553.2   14543.3 u_alu/net225807           690905.8750
+    0:08:06 1263382.5     69.36  336540.5   14517.1 u_alu/MDU_u0/result_r_reg_22_/D 691161.7500
+    0:08:08 1263117.5     68.98  335691.5   14516.7 u_PC/o_PC_if_pc_reg_2_/D  690984.8750
+    0:08:10 1262707.6     68.68  334121.9   14515.8 u_PC/o_PC_if_pc_reg_2_/D  690709.1250
+    0:08:13 1262581.1     68.50  332462.9   14515.8 u_PC/o_PC_if_pc_reg_2_/D  690591.7500
+    0:08:14 1262505.7     68.43  332541.4   14515.8 u_PC/o_PC_if_pc_reg_2_/D  690542.0625
+    0:08:16 1262418.0     68.37  332566.3   14515.8 u_alu/MDU_u0/result_r_reg_22_/D 690490.0625
+    0:08:21 1262430.3     68.33  332517.6   14515.3 u_alu/net228020           690479.8750
+    0:08:24 1269228.9     70.68  332845.5   14139.4 u_alu/net228261           693821.9375
+    0:08:28 1274212.7     72.47  336490.3   13910.6 n1093                     695988.3125
+    0:08:31 1276561.8     72.45  336638.2   12521.7 u_regfile/net357138       696922.8125
+    0:08:33 1278221.7     72.45  336802.5   11741.7 gen_branch_predictor_u_BTB/net351833 697972.0625
+    0:08:36 1278582.6     70.72  335729.1   11583.7 u_alu/MDU_u0/result_r_reg_26_/D 698202.5625
+    0:08:39 1278525.5     69.85  334922.5   11583.7 u_PC/o_PC_if_pc_reg_17_/D 698206.6250
+    0:08:41 1278527.6     69.38  334783.6   11583.7 u_PC/o_PC_if_pc_reg_17_/D 698215.1875
+    0:08:43 1278425.6     69.20  334556.6   11583.7 u_PC/o_PC_if_pc_reg_17_/D 698129.8125
+    0:08:45 1278258.4     68.81  334311.6   11583.5 net210603                 698003.2500
+    0:08:47 1278272.7     68.81  334311.4   11581.8                           698015.6875
+    0:08:59 1287891.5     68.93  334593.4   11928.1                           703321.2500
+
+
+  Beginning Leakage Power Optimization  (max_leakage_power 0)
+  ------------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:08:59 1287891.5     68.93  334593.4   11928.1                           703321.2500
+  Global Optimization (Phase 36)
+  Global Optimization (Phase 37)
+  Global Optimization (Phase 38)
+  Global Optimization (Phase 39)
+  Global Optimization (Phase 40)
+  Global Optimization (Phase 41)
+  Global Optimization (Phase 42)
+  Global Optimization (Phase 43)
+  Global Optimization (Phase 44)
+  Global Optimization (Phase 45)
+  Global Optimization (Phase 46)
+  Global Optimization (Phase 47)
+  Global Optimization (Phase 48)
+  Global Optimization (Phase 49)
+  Global Optimization (Phase 50)
+  Global Optimization (Phase 51)
+  Global Optimization (Phase 52)
+  Global Optimization (Phase 53)
+  Global Optimization (Phase 54)
+Information: Complementing port 'o_CSR_mepc[2]' in design 'CSR'.
+	 The new name of the port is 'o_CSR_mepc[2]_BAR'. (OPT-319)
+Information: Complementing port 'i_CSR_en' in design 'CSR'.
+	 The new name of the port is 'i_CSR_en_BAR'. (OPT-319)
+    0:09:33 1155740.1     68.81  338175.8     235.5 u_PC/o_PC_if_pc_reg_7_/D  641192.3125
+    0:09:34 1155819.7     68.51  338077.9     235.5                           641218.4375
+    0:09:43 1164673.8     68.79  340191.8     570.3                           646182.5625
+    0:09:43 1164673.8     68.79  340191.8     570.3                           646182.5625
+    0:09:46 1160595.4     68.79  340101.3     562.3                           642646.6875
+    0:09:46 1160595.4     68.79  340101.3     562.3                           642646.6875
+    0:09:46 1160595.4     68.79  340101.3     562.3                           642646.6875
+    0:09:46 1160595.4     68.79  340101.3     562.3                           642646.6875
+    0:09:46 1160730.0     68.60  337978.0     562.3                           642716.2500
+    0:09:46 1160730.0     68.60  337978.0     562.3                           642716.2500
+    0:09:47 1160876.8     68.50  337637.8     564.5                           642796.7500
+    0:09:47 1160876.8     68.50  337637.8     564.5                           642796.7500
+    0:09:59 1164529.0     67.20  334362.4     731.5                           644614.1250
+    0:09:59 1164529.0     67.20  334362.4     731.5                           644614.1250
+    0:10:01 1166578.4     66.94  333416.5     785.9                           645735.1875
+    0:10:01 1166578.4     66.94  333416.5     785.9                           645735.1875
+    0:10:05 1167812.1     66.59  331437.4     822.2                           646344.6875
+    0:10:05 1167812.1     66.59  331437.4     822.2                           646344.6875
+    0:10:06 1167838.6     66.55  331266.2     822.1                           646354.5625
+    0:10:06 1167838.6     66.55  331266.2     822.1                           646354.5625
+    0:10:07 1168067.0     66.55  331277.4     822.1                           646483.7500
+    0:10:07 1168067.0     66.55  331277.4     822.1                           646483.7500
+    0:10:07 1168067.0     66.55  331277.4     822.1                           646483.7500
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:10:09 1168054.8     66.55  331277.4     822.1                           646476.8750
+    0:10:18 1122307.7     67.09  329875.6     836.3                           621744.0625
+    0:10:22 1121645.0     66.59  328755.8     844.2                           621449.8750
+    0:10:25 1121296.3     66.59  323636.4     844.2                           621271.9375
+    0:10:29 1120815.0     66.59  323556.0     844.2                           621003.0625
+    0:10:30 1119948.4     66.59  323550.7     842.6                           620609.6875
+    0:10:31 1119840.3     66.58  323549.5     867.9                           620587.5625
+    0:10:31 1119840.3     66.58  323549.5     867.9                           620587.5625
+    0:10:33 1121012.8     66.58  323471.8     847.7                           621341.5625
+    0:10:35 1118867.6     66.58  323562.8     823.4                           620266.9375
+    0:10:41 1116139.2     66.58  323531.9     808.9                           618796.7500
+    0:10:42 1115046.2     66.58  323548.2     784.3                           618268.6875
+    0:10:44 1114595.5     66.58  323261.8     704.7 u_regfile/net373067       617988.8750
+    0:10:46 1114228.5     66.58  322753.7     585.8 u_alu/net231945           617696.6250
+    0:10:48 1114324.3     66.57  322701.3     411.2 u_regfile/net221138       617749.0000
+    0:10:51 1114577.2     66.56  322588.8     337.2 u_PC/o_PC_if_pc_reg_9_/D  617891.6875
+    0:10:56 1114550.7     66.66  323543.0     323.0 u_PC/o_PC_if_pc_reg_3_/D  617862.8750
+    0:11:00 1114583.3     66.22  321850.8     323.0 u_PC/o_PC_if_pc_reg_3_/D  617855.7500
+    0:11:04 1114487.4     66.05  321206.1     321.7 EXMEM_alu_result[23]      617825.3750
+    0:11:07 1115295.0     66.33  321073.8     168.5 u_PC/o_PC_if_pc_reg_6_/D  618254.5000
+    0:11:10 1115415.3     66.18  321010.0     168.5                           618323.8750
+    0:11:14 1116351.3     65.70  326110.2     276.5                           618813.2500
+    0:11:18 1116006.6     65.70  325051.2     274.7                           618652.8125
+    0:11:23 1116149.4     65.70  324921.0     272.7                           618775.8125
+    0:11:25 1116167.7     65.70  324914.3     272.7                           618789.6250
+    0:11:28 1116224.8     65.70  324794.0     272.7                           618826.2500
+    0:11:31 1116365.5     65.70  324466.7     272.7                           618925.8750
+    0:11:35 1116587.8     65.70  324179.6     272.7                           619078.8750
+    0:11:38 1116753.0     65.70  324106.5     272.7                           619200.0625
+    0:11:38 1116830.5     65.67  324295.5     273.0                           619251.4375
+    0:11:45 1110184.8     65.66  323182.6     284.2                           615189.0625
+Loading db file '/home/sut541/homework/DC_FLOW/RP90T2_018G3HD5VSBCD1P6M9Tlib_FB_v1d3/synopsys/RP90T2_018g3_max_1d8V.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Warning: Design 'riscv_core' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+     Net 'u_wrap_dram/i_Dram_clk': 6137 load(s), 1 driver(s), 10 inout(s)
+Information: Building the design 'ICache' instantiated from design 'riscv_core' with
+	the parameters "ADDR_WIDTH=32,DATA_WIDTH=32,CACHE_DEPTH=256,LINE_WORDS=4". (HDL-193)
+Warning: Cannot find the design 'ICache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'DCache' instantiated from design 'riscv_core' with
+	the parameters "DATA_W=32,ADDR_W=32". (HDL-193)
+Warning: Cannot find the design 'DCache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'S55NLLGSPH_X512Y16D32_BW'. (HDL-193)
+Warning: Cannot find the design 'S55NLLGSPH_X512Y16D32_BW' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'ICache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'DCache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_iram'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_dram'. (LINK-5)
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated black box outputs. (PWR-428)
+1

@@ -1,0 +1,92 @@
+Warning: Design 'riscv_core' has '4' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : riscv_core
+Version: O-2018.06-SP1
+Date   : Mon Jul  6 16:30:13 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: RP90T2_018g3_max_1d8V
+Wire Load Model Mode: top
+
+  Startpoint: u_memwb_o_MEMWB_rd_addr_reg_2_
+              (rising edge-triggered flip-flop clocked by sys_clk)
+  Endpoint: u_PC_o_PC_if_pc_reg_6_
+            (rising edge-triggered flip-flop clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sys_clk (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  u_memwb_o_MEMWB_rd_addr_reg_2_/CK (dfcrq2)              0.00 #     1.00 r
+  u_memwb_o_MEMWB_rd_addr_reg_2_/Q (dfcrq2)               5.80       6.80 f
+  U2011/Y (buffd10)                                       2.12       8.92 f
+  u_regfile/i_Regfile_rd_addr[2] (Regfile)                0.00       8.92 f
+  u_regfile/U245/Y (inv0d1)                               1.43      10.35 r
+  u_regfile/U458/Y (nd02d4)                               1.10      11.45 f
+  u_regfile/U2229/Y (nd02d4)                              0.88      12.33 r
+  u_regfile/U2226/Y (nd02d4)                              0.99      13.32 f
+  u_regfile/U4876/Y (nr02d8)                              1.67      14.99 r
+  u_regfile/U1843/Y (nd02d8)                              1.62      16.61 f
+  u_regfile/U556/Y (buffd24)                              2.17      18.78 f
+  u_regfile/U1285/Y (nd02d4)                              1.03      19.82 r
+  u_regfile/U243/Y (inv0d6)                               0.84      20.66 f
+  u_regfile/U108/Y (aoi22d1)                              1.54      22.20 r
+  u_regfile/U2249/Y (an04d2)                              3.93      26.13 r
+  u_regfile/U2272/Y (nd02d4)                              1.09      27.22 f
+  u_regfile/o_Regfile_ex_rs2_data[21] (Regfile)           0.00      27.22 f
+  U4905/Y (nd02d4)                                        0.90      28.12 r
+  U2165/Y (nd02d4)                                        1.06      29.18 f
+  U6722/Y (xn02d1)                                        4.14      33.33 r
+  U6720/Y (nd03d2)                                        1.65      34.98 f
+  U4778/Y (nr02d2)                                        1.72      36.70 r
+  U4733/Y (nd03d2)                                        1.48      38.18 f
+  U4764/Y (inv0d2)                                        1.16      39.34 r
+  U6626/Y (nd04d4)                                        2.23      41.57 f
+  U2258/Y (oaim211d4)                                     1.71      43.29 r
+  U5821/Y (nd02d4)                                        1.58      44.87 f
+  U4687/Y (nd02d8)                                        1.36      46.23 r
+  U4763/Y (nd03d8)                                        1.49      47.72 f
+  U2801/Y (nd03d2)                                        1.02      48.73 r
+  U3194/Y (nd03d2)                                        1.29      50.02 f
+  U3187/Y (inv0d2)                                        1.58      51.60 r
+  U2049/Y (nd03d8)                                        1.60      53.20 f
+  U6737/Y (nr02d8)                                        1.65      54.85 r
+  U4800/Y (nd03d8)                                        1.70      56.55 f
+  U5000/Y (inv0d4)                                        0.95      57.50 r
+  U5879/Y (nd02d4)                                        0.65      58.16 f
+  U2533/Y (nr02d2)                                        1.34      59.49 r
+  U3618/Y (nd04d2)                                        1.75      61.24 f
+  U7594/Y (oaim2m11d2)                                    1.49      62.73 r
+  U4830/Y (oaim211d4)                                     1.50      64.23 f
+  U4828/Y (inv0d4)                                        1.32      65.55 r
+  U6021/Y (nr02d4)                                        0.85      66.39 f
+  U7348/Y (inv0d8)                                        0.86      67.25 r
+  U2121/Y (inv0d6)                                        0.80      68.05 f
+  U2145/Y (aoi22d1)                                       2.09      70.14 r
+  U2268/Y (nd04d1)                                        1.93      72.07 f
+  u_PC_o_PC_if_pc_reg_6_/D (dfcrq8)                       0.00      72.07 f
+  data arrival time                                                 72.07
+
+  clock sys_clk (rise edge)                              10.00      10.00
+  clock network delay (ideal)                             1.00      11.00
+  clock uncertainty                                      -0.30      10.70
+  u_PC_o_PC_if_pc_reg_6_/CK (dfcrq8)                      0.00      10.70 r
+  library setup time                                     -3.41       7.29
+  data required time                                                 7.29
+  --------------------------------------------------------------------------
+  data required time                                                 7.29
+  data arrival time                                                -72.07
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                 -64.79
+
+
+1

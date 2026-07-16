@@ -1,0 +1,18 @@
+Warning: Design 'riscv_core' has '4' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : timing
+        -loops
+        -max_paths 1
+Design : riscv_core
+Version: O-2018.06-SP1
+Date   : Mon Jul  6 16:30:14 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: RP90T2_018g3_max_1d8V
+Wire Load Model Mode: top
+No loops.
+
+1

@@ -1,0 +1,22 @@
+Warning: Design 'riscv_core' has '4' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : port
+Design : riscv_core
+Version: O-2018.06-SP1
+Date   : Mon Jul  6 16:12:24 2026
+****************************************
+
+
+
+Attributes:
+    d - dont_touch_network
+
+                       Pin      Wire     Max     Max     Connection
+Port           Dir     Load     Load     Trans   Cap     Class      Attrs
+--------------------------------------------------------------------------------
+sys_clk        in      0.0000   0.0000   --      --      --         d
+sys_rst_n      in      0.0000   0.0000    3.00    0.31   --         
+led_test       out     0.0028   0.0000   --      --      --         
+
+1

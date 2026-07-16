@@ -1,0 +1,39 @@
+Warning: Design 'riscv_core' has '4' unresolved references. For more detailed information, use the "link" command. (UID-341)
+Information: Updating graph... (UID-83)
+Warning: Design 'riscv_core' contains 9 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : clocks
+Design : riscv_core
+Version: O-2018.06-SP1
+Date   : Mon Jul  6 16:12:23 2026
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+sys_clk         10.00   {0 5}               d         {sys_clk}
+--------------------------------------------------------------------------------
+1
+Warning: Design 'riscv_core' has '4' unresolved references. For more detailed information, use the "link" command. (UID-341)
+Information: Updating design information... (UID-85)
+Warning: Design 'riscv_core' contains 9 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : clock_skew
+Design : riscv_core
+Version: O-2018.06-SP1
+Date   : Mon Jul  6 16:12:24 2026
+****************************************
+
+                 Rise      Fall  Min Rise  Min fall        Uncertainty
+Object          Delay     Delay     Delay     Delay     Plus      Minus
+--------------------------------------------------------------------------------
+sys_clk          1.00      1.00      1.00      1.00      0.10      0.30
+1

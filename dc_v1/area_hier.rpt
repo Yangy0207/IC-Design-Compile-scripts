@@ -1,0 +1,54 @@
+Warning: Design 'riscv_core' has '4' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : area
+Design : riscv_core
+Version: O-2018.06-SP1
+Date   : Mon Jul  6 16:30:14 2026
+****************************************
+
+Library(s) Used:
+
+    RP90T2_018g3_max_1d8V (File: /home/sut541/homework/DC_FLOW/RP90T2_018G3HD5VSBCD1P6M9Tlib_FB_v1d3/synopsys/RP90T2_018g3_max_1d8V.db)
+
+Number of ports:                         1029
+Number of nets:                         44347
+Number of cells:                        42744
+Number of combinational cells:          36587
+Number of sequential cells:              6149
+Number of macros/black boxes:               0
+Number of buf/inv:                       8354
+Number of references:                     151
+
+Combinational area:             600317.369440
+Buf/Inv area:                    96422.818758
+Noncombinational area:          499934.539307
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:               1100251.908747
+Total area:                 undefined
+
+Information: This design contains black box (unknown) components. (RPT-8)
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area               Local cell area
+                                  ---------------------  -------------------------------- 
+Hierarchical cell                 Absolute      Percent  Combi-       Noncombi-    Black-
+                                  Total         Total    national     national     boxes   Design
+--------------------------------  ------------  -------  -----------  -----------  ------  ------------------
+riscv_core                        1100251.9087    100.0  119755.1524   64321.9819  0.0000  riscv_core
+gen_branch_predictor_u_BTB         488207.1490     44.4  208267.9449  279939.2041  0.0000  BTB
+u_CSR                               60830.9010      5.5   30088.1605   30742.7405  0.0000  CSR
+u_alu                              152477.9410     13.9  124504.4135   27973.5276  0.0000  ALU
+u_bridge                            18776.8070      1.7    6843.5013   11933.3057  0.0000  icache_sram_bridge
+u_regfile                          184576.7407     16.8  100329.8902   84246.8505  0.0000  Regfile
+u_stu_aligner                        1458.0165      0.1    1458.0165       0.0000  0.0000  STU
+u_wrap_dram                          7430.7863      0.7    6812.9135     617.8727  0.0000  wrap_dram
+u_wrap_iram                          2416.4329      0.2    2257.3766     159.0564  0.0000  wrap_iram
+--------------------------------  ------------  -------  -----------  -----------  ------  ------------------
+Total                                                    600317.3694  499934.5393  0.0000
+
+1

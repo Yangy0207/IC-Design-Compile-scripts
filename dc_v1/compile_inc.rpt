@@ -1,0 +1,200 @@
+Information: Failed to find dw_foundation.sldb in the user defined search_path, load it from 'Synopsys Root'. (UISN-70)
+Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
+Information: Building the design 'ICache' instantiated from design 'riscv_core' with
+	the parameters "ADDR_WIDTH=32,DATA_WIDTH=32,CACHE_DEPTH=256,LINE_WORDS=4". (HDL-193)
+Warning: Cannot find the design 'ICache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'DCache' instantiated from design 'riscv_core' with
+	the parameters "DATA_W=32,ADDR_W=32". (HDL-193)
+Warning: Cannot find the design 'DCache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'S55NLLGSPH_X512Y16D32_BW'. (HDL-193)
+Warning: Cannot find the design 'S55NLLGSPH_X512Y16D32_BW' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'ICache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'DCache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_iram'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_dram'. (LINK-5)
+Warning: The -area_high_effort_script option is ignored. To enable further area optimization, use the optimize_netlist -area command. (OPT-1341)
+Information: Performing power optimization. (PWR-850)
+Alib files are up-to-date.
+Information: Running optimization using a maximum of 8 cores. (OPT-1500)
+Warning: Ignoring compile_fix_multiple_port_nets = TRUE. (UIO-60)
+
+Information: There are 464 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+
+Loaded alib file './alib-52/RP90T2_018g3_max_1d8V.db.alib'
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping  (Incremental)
+  ------------------------
+Information: Building the design 'ICache' instantiated from design 'riscv_core' with
+	the parameters "ADDR_WIDTH=32,DATA_WIDTH=32,CACHE_DEPTH=256,LINE_WORDS=4". (HDL-193)
+Warning: Cannot find the design 'ICache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'DCache' instantiated from design 'riscv_core' with
+	the parameters "DATA_W=32,ADDR_W=32". (HDL-193)
+Warning: Cannot find the design 'DCache' in the library 'WORK'. (LBR-1)
+Information: Building the design 'S55NLLGSPH_X512Y16D32_BW'. (HDL-193)
+Warning: Cannot find the design 'S55NLLGSPH_X512Y16D32_BW' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'ICache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'DCache' in 'riscv_core'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_iram'. (LINK-5)
+Warning: Unable to resolve reference 'S55NLLGSPH_X512Y16D32_BW' in 'wrap_dram'. (LINK-5)
+Warning: Design 'riscv_core' has '4' unresolved references. For more detailed information, use the "link" command. (UID-341)
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'tielo' in the library 'RP90T2_018g3_max_1d8V' is not characterized for internal power. (PWR-536)
+Information: The library cell 'tiehi' in the library 'RP90T2_018g3_max_1d8V' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:03 1110184.8     65.66  323133.0     284.2                           615189.0625
+    0:00:03 1110184.8     65.66  323133.0     284.2                           615189.0625
+    0:00:06 1110058.3     65.66  323120.9     284.2                           615124.6250
+    0:00:08 1109487.4     65.64  323099.9     284.2                           614845.0000
+    0:00:11 1109232.5     65.64  323407.2     284.2                           614722.4375
+
+  Beginning Mapping Optimizations  (Ultra High effort)  (Incremental)
+  -------------------------------
+
+  Beginning Incremental Implementation Selection
+  ----------------------------------------------
+    0:00:37 1108985.7     65.60  323699.5     283.1                           614640.5625
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:37 1108985.7     65.60  323699.5     283.1                           614640.5625
+    0:00:39 1108969.4     65.60  323701.5     283.7                           614631.8125
+    0:00:41 1109650.5     65.60  323617.9     281.5                           615037.6250
+    0:00:41 1109650.5     65.60  323617.9     281.5                           615037.6250
+    0:00:41 1109652.5     65.60  323619.5     281.5                           615034.5000
+    0:00:41 1109652.5     65.60  323619.5     281.5                           615034.5000
+    0:00:48 1112173.0     65.37  321805.7     348.0                           616467.3750
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:00:49 1112173.0     65.37  321805.7     348.0                           616467.3750
+    0:00:50 1112197.4     65.35  321805.2     348.1                           616481.7500
+    0:00:50 1112197.4     65.35  321805.2     348.1                           616481.7500
+    0:00:51 1112197.4     65.35  321805.2     348.1                           616481.7500
+    0:00:51 1112197.4     65.35  321805.2     348.1                           616481.7500
+    0:00:54 1106634.6     65.35  322311.1     432.3                           613805.1875
+
+
+  Beginning Design Rule Fixing  (min_capacitance)  (max_transition)  (max_fanout)
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:54 1106634.6     65.35  322311.1     432.3                           613805.1875
+    0:00:56 1108202.7     65.35  322303.7     287.4 n4175                     614491.1250
+    0:00:58 1108113.0     65.35  322225.7     228.0 u_regfile/n4404           614450.7500
+    0:01:03 1108066.1     65.10  322069.8     234.7 u_alu/MDU_u0/result_r_reg_15_/D 614430.0000
+    0:01:07 1108115.0     64.98  321464.2     242.9 u_PC/o_PC_if_pc_reg_6_/D  614433.0625
+    0:01:11 1108349.5     64.94  321422.9     211.2 u_regfile/n36             614550.5000
+    0:01:16 1108755.3     65.18  322364.2     202.1 u_PC/o_PC_if_pc_reg_6_/D  614775.5000
+    0:01:21 1108783.9     65.24  322822.4     201.7 n1764                     614760.8750
+    0:01:26 1108912.3     65.03  322025.6     170.5 u_PC/o_PC_if_pc_reg_6_/D  614832.5000
+    0:01:30 1108792.0     64.97  321840.0     170.5                           614778.5625
+    0:01:32 1108671.7     64.97  321826.6     170.5                           614692.0000
+    0:01:32 1108671.7     64.97  321826.6     170.5                           614692.0000
+    0:01:32 1108675.8     64.97  321701.1     170.8                           614703.3750
+    0:01:32 1108675.8     64.97  321701.1     170.8                           614703.3750
+    0:01:42 1109760.6     64.72  321858.6     277.6                           615203.6250
+    0:01:43 1109760.6     64.72  321858.6     277.6                           615203.6250
+    0:01:51 1111765.1     64.79  322437.7     300.2                           616266.1250
+    0:01:51 1111765.1     64.79  322437.7     300.2                           616266.1250
+    0:01:53 1111867.1     64.76  322136.2     302.4                           616295.7500
+    0:02:02 1111632.6     64.83  322998.2     297.4                           616171.5000
+    0:02:04 1110447.8     64.91  322038.7     295.0                           615558.9375
+    0:02:07 1110019.6     64.91  321680.7     293.9                           615329.6875
+    0:02:11 1110040.0     64.91  321490.5     293.9                           615365.7500
+    0:02:14 1110176.6     64.91  321402.7     293.7                           615460.5625
+    0:02:17 1110296.9     64.91  321324.4     293.7                           615516.6875
+    0:02:21 1110243.9     64.91  321254.9     293.7                           615474.3750
+    0:02:25 1110405.0     64.91  321216.6     293.7                           615587.5625
+    0:02:28 1110490.7     64.91  321150.7     293.7                           615645.3125
+    0:02:33 1110509.0     64.91  321115.6     293.7                           615660.6875
+    0:02:38 1110580.4     64.89  321010.0     293.7                           615696.5000
+    0:02:41 1110631.4     64.88  321173.1     293.7                           615719.3125
+    0:02:44 1110619.1     64.88  321147.7     293.7                           615705.8750
+    0:02:48 1110623.2     64.88  321139.1     293.7                           615707.2500
+    0:02:51 1110623.2     64.88  321138.8     293.7                           615707.0625
+    0:02:53 1110615.0     64.88  321138.4     293.7                           615697.4375
+    0:02:57 1110594.7     64.88  321110.4     293.7                           615682.6250
+    0:02:59 1110529.4     64.88  321113.8     293.7                           615644.1875
+    0:03:05 1110529.4     64.88  321113.7     293.7                           615639.4375
+    0:03:08 1110570.2     65.16  322036.0     293.5                           615667.7500
+    0:03:11 1110617.1     64.88  320961.7     293.5                           615692.0625
+    0:03:15 1110527.4     65.33  320953.4     290.9                           615625.6875
+    0:03:17 1110647.7     64.88  320583.0     290.3                           615719.5625
+    0:03:18 1110712.9     64.88  320450.3     290.0                           615752.5625
+    0:03:20 1110700.7     64.88  320453.6     287.2                           615743.0625
+    0:03:20 1110700.7     64.88  320453.6     287.2                           615743.0625
+    0:03:21 1110800.6     64.76  320352.2     289.9                           615803.2500
+    0:03:21 1110800.6     64.76  320352.2     289.9                           615803.2500
+    0:03:29 1113635.1     64.89  322422.8     321.2                           617292.3125
+    0:03:29 1113635.1     64.89  322422.8     321.2                           617292.3125
+    0:03:29 1113635.1     64.89  322422.8     321.2                           617292.3125
+    0:03:30 1113635.1     64.89  322422.8     321.2                           617292.3125
+    0:03:30 1113635.1     64.89  322422.8     321.2                           617292.3125
+    0:03:31 1113635.1     64.89  322422.8     321.2                           617292.3125
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:03:31 1113635.1     64.89  322422.8     321.2                           617292.3125
+    0:03:33 1113594.3     64.89  322417.6     315.2                           617269.7500
+    0:03:34 1112193.4     64.89  322223.0     314.2                           616584.4375
+    0:03:40 1111422.6     64.89  322267.0     313.5                           616210.7500
+    0:03:42 1110566.1     64.89  322273.1     311.0                           615770.0625
+    0:03:44 1110358.1     64.88  322229.0     310.5                           615603.3750
+    0:03:47 1110747.6     64.88  322209.9     277.9 u_regfile/net385848       615789.3125
+    0:03:50 1110717.0     64.88  322196.4     246.4 u_regfile/n4793           615772.2500
+    0:03:54 1110582.4     64.70  321449.0     262.4 u_PC/o_PC_if_pc_reg_6_/D  615681.1875
+    0:03:57 1110592.6     64.70  321352.9     256.4 u_alu/n4565               615677.6250
+    0:04:02 1110574.3     65.34  323360.1     184.5 u_regfile/net385848       615677.8750
+    0:04:06 1110568.1     65.01  322590.8     170.5 u_PC/o_PC_if_pc_reg_6_/D  615659.8125
+    0:04:13 1110417.2     64.73  321522.1     170.5                           615559.4375
+    0:04:18 1103965.3     65.24  322455.9     188.2                           611586.1250
+    0:04:21 1103999.9     64.82  322360.6     188.2                           611621.2500
+    0:04:23 1103849.0     64.82  322500.8     188.2                           611543.1250
+    0:04:24 1103765.4     64.82  322518.2     188.2                           611518.4375
+    0:04:25 1103537.0     64.82  322529.0     188.2                           611437.4375
+    0:04:27 1103367.8     64.82  322581.7     188.2                           611406.1250
+    0:04:29 1103194.5     64.81  322551.0     188.2                           611293.5625
+    0:04:31 1103159.8     64.81  322448.2     188.2                           611260.5000
+    0:04:33 1103135.3     64.81  322409.4     188.2                           611241.3750
+    0:04:36 1103133.3     64.81  321997.1     188.2                           611241.7500
+    0:04:38 1103129.2     64.81  321997.1     188.2                           611238.1875
+    0:04:41 1103129.2     64.81  321982.7     188.2                           611237.6875
+    0:04:43 1103127.2     64.81  321954.6     188.2                           611236.8125
+    0:04:44 1103123.1     64.81  321942.5     188.2                           611231.0000
+    0:04:46 1103088.4     64.81  321781.7     188.2                           611207.0000
+    0:04:49 1103061.9     64.81  321681.0     188.2                           611189.4375
+    0:04:50 1103292.3     64.81  321657.2     189.3                           611306.6250
+    0:04:56 1100251.9     64.79  321654.3     180.8                           609630.3125
+Loading db file '/home/sut541/homework/DC_FLOW/RP90T2_018G3HD5VSBCD1P6M9Tlib_FB_v1d3/synopsys/RP90T2_018g3_max_1d8V.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Warning: Design 'riscv_core' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+     Net 'u_wrap_dram/i_Dram_clk': 6137 load(s), 1 driver(s), 10 inout(s)
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated black box outputs. (PWR-428)
+1

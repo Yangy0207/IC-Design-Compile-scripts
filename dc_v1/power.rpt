@@ -1,0 +1,53 @@
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+Warning: Design has unannotated black box outputs. (PWR-428)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : riscv_core
+Version: O-2018.06-SP1
+Date   : Mon Jul  6 16:30:16 2026
+****************************************
+
+
+Library(s) Used:
+
+    RP90T2_018g3_max_1d8V (File: /home/sut541/homework/DC_FLOW/RP90T2_018G3HD5VSBCD1P6M9Tlib_FB_v1d3/synopsys/RP90T2_018g3_max_1d8V.db)
+
+
+Operating Conditions: slow   Library: RP90T2_018g3_max_1d8V
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 1.8  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+  Cell Internal Power  =  67.2285 mW   (19%)
+  Net Switching Power  = 295.4483 mW   (81%)
+                         ---------
+Total Dynamic Power    = 362.6768 mW  (100%)
+
+Cell Leakage Power     = 622.0143 nW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.6273          295.1787        1.9547e+05          295.8057  (  81.56%)
+register          66.4123        3.3453e-02        3.0232e+05           66.4462  (  18.32%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.1886            0.2308        1.2422e+05            0.4195  (   0.12%)
+--------------------------------------------------------------------------------------------------
+Total             67.2283 mW       295.4429 mW     6.2201e+05 pW       362.6715 mW
+1
